@@ -47,4 +47,10 @@ Key findings (full write-up in [MEMO.md](MEMO.md)):
 All outputs are in [`results/`](results/).
 
 ## Dashboard
-_Pending: Looker Studio link and screenshots go in `dashboard/`._
+Built in Looker Studio (now Data Studio) on the BigQuery output tables (`channel_group_kpis`, `funnel`, `channel_weekly`).
+
+**Live report:** https://datastudio.google.com/reporting/3b507a25-e665-4b53-935d-a5309484061c
+
+![Dashboard](dashboard/dashboard.png)
+
+It has KPI scorecards, a channel table (users, sessions, conversion rate, revenue, revenue per user, AOV), conversion rate by channel, the closed session-to-purchase funnel, and weekly revenue by channel showing the Nov–Dec holiday peak.
