@@ -49,7 +49,7 @@ All outputs are in [`results/`](results/).
 ## Dashboard
 Built in Looker Studio (now Data Studio) on the BigQuery output tables (`channel_group_kpis`, `funnel`, `channel_weekly`).
 
-**Live report:** https://datastudio.google.com/reporting/3b507a25-e665-4b53-935d-a5309484061c
+**Live report:** https://datastudio.google.com/reporting/3b507a25-e665-4b53-935d-a5309484061c (opens for anyone with a Google account; the screenshot below shows the same page)
 
 ![Dashboard](dashboard/dashboard.png)
 
