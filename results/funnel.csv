@@ -1,0 +1,6 @@
+step,step_name,closed_sessions,pct_of_sessions,step_conversion,open_sessions
+1,session,360129,1.0,,360129
+2,view_item,77020,0.2139,0.2139,77020
+3,add_to_cart,15173,0.0421,0.197,15188
+4,begin_checkout,5959,0.0165,0.3927,11106
+5,purchase,2848,0.0079,0.4779,4848

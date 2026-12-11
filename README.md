@@ -14,7 +14,8 @@ raw GA4 events (one row per event)
        ├─ 02_funnel.sql            → ga4_funnel.funnel             overall closed + open funnel
        ├─ 03_funnel_by_channel.sql → ga4_funnel.funnel_by_channel  where each channel drops off
        ├─ 04_channel_kpis.sql      → ga4_funnel.channel_kpis       users, sessions, CVR, revenue/user, AOV by source/medium/campaign
-       └─ 05_channel_weekly.sql    → ga4_funnel.channel_weekly     weekly trend by channel
+       ├─ 05_channel_weekly.sql    → ga4_funnel.channel_weekly     weekly trend by channel
+       └─ 06_channel_group_kpis.sql → ga4_funnel.channel_group_kpis channel scorecard (distinct users)
 ```
 `00_profile.sql` and `00_event_names.sql` profile the raw data first. See [docs/data_dictionary.md](docs/data_dictionary.md) for every column and [docs/methodology.md](docs/methodology.md) for the sessionizing, funnel and attribution choices.
 
@@ -26,7 +27,24 @@ raw GA4 events (one row per event)
 The script builds the tables in your project and writes CSVs to `results/`. Sandbox tables expire after 60 days, so re-run the script to rebuild them.
 
 ## Results
-_Pending first run._
+Data: **4,295,584 events** · 92 days · **360,129 sessions** · **270,154 users** · 5,692 purchases · $362,165 revenue (obfuscated)
+
+**Funnel (closed, same session):** 360,129 sessions → 77,020 view an item (21.4%) → 15,173 add to cart (4.2%) → 5,959 begin checkout (1.65%) → 2,848 purchase (0.79%). The biggest leak is product page → cart: 80.3% of sessions that view an item drop there. 4,848 sessions contain a purchase, but only 2,848 complete the full path in one session, so many buyers build a cart and come back later.
+
+| Channel | Users | Conv. rate | Revenue share | Rev / user |
+|---|---:|---:|---:|---:|
+| Organic Search | 112,358 | 1.10% | 28.7% | $0.93 |
+| Obfuscated / Unknown | 65,309 | 1.62% | 23.7% | $1.32 |
+| Referral | 55,495 | 1.66% | 23.1% | $1.51 |
+| Direct | 75,951 | 1.29% | 22.0% | $1.05 |
+| Paid Search | 15,528 | 0.98% | 2.5% | $0.58 |
+
+Key findings (full write-up in [MEMO.md](MEMO.md)):
+- Paid search is last on conversion, revenue per user and AOV ($54.55).
+- The store's own domain is credited as a referral source with 12.8% of revenue, which points to a missing referral exclusion.
+- Weeks of Nov 16 – Dec 14 drove 65.2% of revenue. Conversion fell from 1.99% (week of Dec 7) to 0.56% (week of Jan 4).
+
+All outputs are in [`results/`](results/).
 
 ## Dashboard
 _Pending: Looker Studio link and screenshots go in `dashboard/`._

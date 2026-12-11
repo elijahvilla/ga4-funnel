@@ -1,0 +1,2 @@
+total_events,first_date,last_date,days,users,sessions,events_without_session_id,distinct_event_names,purchase_events
+4295584,2020-11-01,2021-01-31,92,270154,360129,0,17,5692

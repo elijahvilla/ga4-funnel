@@ -41,5 +41,10 @@ Per channel_group × source × medium × campaign:
 | revenue_per_user | revenue_usd / users |
 | aov_usd | revenue_usd / purchases |
 
+Users can appear in more than one row (see methodology), so don't add `users` up across rows.
+
+## `ga4_funnel.channel_group_kpis`
+The same KPIs per `channel_group`, with true distinct users, plus `revenue_share` (the group's share of total revenue). Use this table for channel-level scorecards.
+
 ## `ga4_funnel.channel_weekly`
 The same KPIs per `session_week` × `channel_group`, used for trend lines.

@@ -1,0 +1,6 @@
+channel_group,users,sessions,purchasing_sessions,purchases,revenue_usd,revenue_share,conversion_rate,revenue_per_user,aov_usd
+Organic Search,112358,122841,1347,1572,104007.0,0.2872,0.011,0.93,66.16
+Obfuscated / Unknown,65309,74687,1213,1445,85931.0,0.2373,0.0162,1.32,59.47
+Referral,55495,63524,1056,1258,83521.0,0.2306,0.0166,1.51,66.39
+Direct,75951,83459,1079,1251,79650.0,0.2199,0.0129,1.05,63.67
+Paid Search,15528,15618,153,166,9056.0,0.025,0.0098,0.58,54.55

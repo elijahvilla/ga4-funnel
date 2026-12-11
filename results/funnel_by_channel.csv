@@ -1,0 +1,6 @@
+channel_group,sessions,view_item,add_to_cart,begin_checkout,purchase,view_rate,view_to_cart,cart_to_checkout,checkout_to_purchase,session_to_purchase
+Organic Search,122841,25740,4733,1788,800,0.2095,0.1839,0.3778,0.4474,0.0065
+Direct,83459,17678,3507,1386,643,0.2118,0.1984,0.3952,0.4639,0.0077
+Obfuscated / Unknown,74687,16344,3452,1410,699,0.2188,0.2112,0.4085,0.4957,0.0094
+Referral,63524,14090,2916,1167,614,0.2218,0.207,0.4002,0.5261,0.0097
+Paid Search,15618,3168,565,208,92,0.2028,0.1783,0.3681,0.4423,0.0059

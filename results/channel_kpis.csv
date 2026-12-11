@@ -1,0 +1,16 @@
+channel_group,source,medium,campaign,users,sessions,purchasing_sessions,purchases,revenue_usd,conversion_rate,revenue_per_user,aov_usd
+Organic Search,google,organic,(organic),103487,112678,1250,1454,95775.0,0.0111,0.93,65.87
+Direct,(direct),(none),(direct),75951,83459,1079,1251,79650.0,0.0129,1.05,63.67
+Obfuscated / Unknown,<Other>,<Other>,<Other>,51036,52056,506,606,35470.0,0.0097,0.69,58.53
+Referral,<Other>,referral,(referral),32879,34671,471,557,37000.0,0.0136,1.13,66.43
+Referral,shop.googlemerchandisestore.com,referral,(referral),26065,28849,585,701,46521.0,0.0203,1.78,66.36
+Obfuscated / Unknown,(data deleted),(data deleted),(data deleted),17638,21766,677,808,48943.0,0.0311,2.77,60.57
+Paid Search,google,cpc,<Other>,15527,15617,153,166,9056.0,0.0098,0.58,54.55
+Organic Search,<Other>,organic,(organic),10095,10163,97,118,8232.0,0.0095,0.82,69.76
+Obfuscated / Unknown,(data deleted),(data deleted),<Other>,466,467,21,22,1121.0,0.045,2.41,50.95
+Obfuscated / Unknown,<Other>,(data deleted),(data deleted),393,396,9,9,397.0,0.0227,1.01,44.11
+Referral,(data deleted),referral,(referral),3,3,0,0,0.0,0.0,0.0,
+Referral,<Other>,referral,<Other>,1,1,0,0,0.0,0.0,0.0,
+Obfuscated / Unknown,<Other>,<Other>,(data deleted),1,1,0,0,0.0,0.0,0.0,
+Paid Search,<Other>,cpc,<Other>,1,1,0,0,0.0,0.0,0.0,
+Obfuscated / Unknown,google,<Other>,<Other>,1,1,0,0,0.0,0.0,0.0,

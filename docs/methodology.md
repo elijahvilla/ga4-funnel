@@ -14,6 +14,8 @@ Steps: session → `view_item` → `add_to_cart` → `begin_checkout` → `purch
 - channels that bring in new users get credit for later repeat purchases
 - channels that drive return visits (email, retargeting) are under-credited
 
+**What this sample actually shows:** the source/medium/campaign never varies within a session (0 of 360,129 sessions have more than one value), so each session gets exactly one channel. It does vary across sessions for 42,263 of 270,154 users (15.6%), which a true first-touch field shouldn't do. That's most likely a side effect of Google's obfuscation. Because of it, user counts are always computed as `COUNT(DISTINCT user_pseudo_id)` at the level being reported (`06_channel_group_kpis.sql`). Adding up rows of `channel_kpis` would count 333,544 "users" instead of 270,154.
+
 Session-scoped attribution would need the `source`/`medium`/`campaign` event parameters on `session_start`/`page_view` events, which are only partly filled in this sample. That's a natural next iteration.
 
 ## Dataset limits
