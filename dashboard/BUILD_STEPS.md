@@ -1,9 +1,9 @@
 # Looker Studio dashboard: build steps
 
-One page, about 20 minutes. Data sources are the BigQuery tables in `market-chanel-project.ga4_funnel`.
+One page, about 20 minutes. Data sources are the BigQuery tables in `<your-gcp-project>.ga4_funnel`.
 
 ## 1. Connect the data
-lookerstudio.google.com → **Create → Report** → **BigQuery** → My Projects → `market-chanel-project` → `ga4_funnel`. Add these four tables as data sources (use **Add data** for each one after the first):
+lookerstudio.google.com → **Create → Report** → **BigQuery** → My Projects → `<your-gcp-project>` → `ga4_funnel`. Add these four tables as data sources (use **Add data** for each one after the first):
 - `channel_group_kpis`
 - `funnel`
 - `funnel_by_channel`
