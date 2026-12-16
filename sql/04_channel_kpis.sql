@@ -1,4 +1,3 @@
--- 04_channel_kpis.sql
 -- Channel scorecard by source / medium / campaign:
 -- users, sessions, conversion rate, revenue, revenue per user, and AOV.
 --   conversion_rate  = sessions with a purchase / sessions

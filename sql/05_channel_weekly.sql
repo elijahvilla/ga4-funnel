@@ -1,4 +1,3 @@
--- 05_channel_weekly.sql
 -- Weekly trend by channel group (weeks start Monday). Feeds the dashboard's trend chart
 -- and the memo's seasonality check (Black Friday / holiday peak vs. January).
 

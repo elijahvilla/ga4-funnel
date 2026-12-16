@@ -1,4 +1,3 @@
--- 06_channel_group_kpis.sql
 -- Channel-group scorecard. Computed from sessions, NOT by summing channel_kpis rows:
 -- in this obfuscated sample a user's traffic_source isn't always constant across
 -- sessions, so 270,154 distinct users show up 333,544 times across source/medium/campaign

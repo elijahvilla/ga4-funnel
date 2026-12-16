@@ -1,4 +1,3 @@
--- 01_build_sessions.sql
 -- Sessionize the raw event stream: one row per session with funnel-step flags,
 -- revenue, and the user's acquisition channel. Every later table reads from this.
 --

@@ -1,4 +1,3 @@
--- 02_funnel.sql
 -- Session-to-purchase funnel, overall. Two views:
 --   closed = a session counts at a step only if it hit every earlier step
 --   open   = a session counts at a step if it ever hit it

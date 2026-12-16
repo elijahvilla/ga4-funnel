@@ -1,4 +1,3 @@
--- 03_funnel_by_channel.sql
 -- Closed funnel broken out by channel group: where does each channel drop off?
 
 CREATE OR REPLACE TABLE ga4_funnel.funnel_by_channel AS

@@ -1,4 +1,3 @@
--- 00_event_names.sql
 -- Event volume by name: confirms the funnel events exist and how often they fire.
 
 SELECT

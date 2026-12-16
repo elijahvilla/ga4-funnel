@@ -1,4 +1,3 @@
--- 00_profile.sql
 -- Profile the raw GA4 export before modeling it: size, date range, users,
 -- sessions, and how many events can't be tied to a session.
 -- Source: bigquery-public-data.ga4_obfuscated_sample_ecommerce (Google Merchandise Store)

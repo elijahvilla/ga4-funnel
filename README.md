@@ -1,8 +1,8 @@
 # E-commerce Marketing Funnel & Channel Analysis
 
-Which marketing channels actually turn visitors into buyers? This project uses BigQuery SQL on Google's public **GA4 e-commerce sample** (the Google Merchandise Store, Nov 2020 – Jan 2021) to build a session-to-purchase funnel and compare conversion rate and revenue per user by source, medium and campaign. Results go into a **Looker Studio** dashboard and a one-page recommendation memo ([MEMO.md](MEMO.md)).
+Which marketing channels actually turn visitors into buyers? This project uses BigQuery SQL on Google's public GA4 e-commerce sample (the Google Merchandise Store, Nov 2020 – Jan 2021) to build a session-to-purchase funnel and compare conversion rate and revenue per user by source, medium and campaign. Results go into a Looker Studio dashboard and a one-page recommendation memo ([MEMO.md](MEMO.md)).
 
-**Stack:** SQL (BigQuery), Google Analytics 4 export schema, Looker Studio
+Stack: SQL (BigQuery), Google Analytics 4 export schema, Looker Studio
 
 ## Data
 `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`: Google's GA4 BigQuery export for its own merch store. It's obfuscated, so some values show up as `<Other>` / `(data deleted)`. Free to query in the BigQuery sandbox.
@@ -27,9 +27,9 @@ raw GA4 events (one row per event)
 The script builds the tables in your project and writes CSVs to `results/`. Sandbox tables expire after 60 days, so re-run the script to rebuild them.
 
 ## Results
-Data: **4,295,584 events** · 92 days · **360,129 sessions** · **270,154 users** · 5,692 purchases · $362,165 revenue (obfuscated)
+Data: 4,295,584 events · 92 days · 360,129 sessions · 270,154 users · 5,692 purchases · $362,165 revenue (obfuscated)
 
-**Funnel (closed, same session):** 360,129 sessions → 77,020 view an item (21.4%) → 15,173 add to cart (4.2%) → 5,959 begin checkout (1.65%) → 2,848 purchase (0.79%). The biggest leak is product page → cart: 80.3% of sessions that view an item drop there. 4,848 sessions contain a purchase, but only 2,848 complete the full path in one session, so many buyers build a cart and come back later.
+Funnel (closed, same session): 360,129 sessions → 77,020 view an item (21.4%) → 15,173 add to cart (4.2%) → 5,959 begin checkout (1.65%) → 2,848 purchase (0.79%). The biggest leak is product page → cart: 80.3% of sessions that view an item drop there. 4,848 sessions contain a purchase, but only 2,848 complete the full path in one session, so many buyers build a cart and come back later.
 
 | Channel | Users | Conv. rate | Revenue share | Rev / user |
 |---|---:|---:|---:|---:|
@@ -49,7 +49,7 @@ All outputs are in [`results/`](results/).
 ## Dashboard
 Built in Looker Studio (now Data Studio) on the BigQuery output tables (`channel_group_kpis`, `funnel`, `channel_weekly`).
 
-**Live report:** https://datastudio.google.com/reporting/3b507a25-e665-4b53-935d-a5309484061c (opens for anyone with a Google account; the screenshot below shows the same page)
+Live report: https://datastudio.google.com/reporting/3b507a25-e665-4b53-935d-a5309484061c (opens for anyone with a Google account; the screenshot below shows the same page)
 
 ![Dashboard](dashboard/dashboard.png)
 
